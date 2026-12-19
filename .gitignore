@@ -1,2 +1,6 @@
 .env
 evaluation/week5_private_eval.json
+# Python temporary files
+__pycache__/
+*.pyc
+evaluation/week5_results/
