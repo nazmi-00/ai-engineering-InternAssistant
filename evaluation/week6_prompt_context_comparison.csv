@@ -1,0 +1,99 @@
+﻿configuration_id,configuration_name,case_id,response,latency_seconds,usage_metadata,error,run_timestamp_utc
+V1,Basic,Q01,The minimum internship duration is twelve (12) weeks [GLI_001].,1.013,"{""prompt_token_count"": 139, ""candidates_token_count"": 19, ""total_token_count"": 158}",,2026-12-22T09:22:59.442384+00:00
+V1,Basic,Q02,"The purpose of industrial training is to enhance students' knowledge and skills in their respective professional fields, as well as to serve as an effort to produce skilled, creative, and competent graduates (Source ID: GLI_002).",1.0,"{""prompt_token_count"": 149, ""candidates_token_count"": 47, ""total_token_count"": 196}",,2026-12-22T09:23:00.443320+00:00
+V1,Basic,Q03,"Based on the provided document, three objectives of industrial training (objektif LI) are:
+
+1. Memberi pengalaman bekerja di industri berkaitan bidang mahasiswa (GLI_003)
+2. Mengaplikasikan pengetahuan dan kemahiran akademik dalam pekerjaan sebenar (GLI_003)
+3. Melatih komunikasi berkesan (GLI_003)
+*(Note: Other valid objectives mentioned in the text are menyediakan laporan teknikal and memupuk kerja berkumpulan).*",5.976,"{""prompt_token_count"": 146, ""candidates_token_count"": 104, ""total_token_count"": 250}",,2026-12-22T09:23:06.419643+00:00
+V1,Basic,Q04,"Mahasiswa dibenarkan mendaftar LI selepas memenuhi syarat berikut: mencapai taraf Kredit Dapat yang ditentukan oleh fakulti, dan/atau mengambil semua kursus prasyarat yang ditentukan oleh fakulti, dan/atau syarat-syarat tambahan yang ditetapkan oleh fakulti (GLI_007).",0.738,"{""prompt_token_count"": 158, ""candidates_token_count"": 61, ""total_token_count"": 219}",,2026-12-22T09:23:07.158280+00:00
+V1,Basic,Q05,Mahasiswa tidak dibenarkan mendaftar lain-lain kursus ketika menjalani LI (GLI_007).,0.444,"{""prompt_token_count"": 122, ""candidates_token_count"": 25, ""total_token_count"": 147}",,2026-12-22T09:23:07.602820+00:00
+V1,Basic,Q06,Mahasiswa tidak dibenarkan bertukar tempat LI kecuali dengan kebenaran pihak Fakulti (Source ID: GLI_008).,0.705,"{""prompt_token_count"": 123, ""candidates_token_count"": 29, ""total_token_count"": 152}",,2026-12-22T09:23:08.307843+00:00
+V1,Basic,Q07,"Students undertaking industrial training overseas must obtain permission from the university, and all associated costs are the responsibility of the students (Source ID: GLI_008).",1.633,"{""prompt_token_count"": 135, ""candidates_token_count"": 33, ""total_token_count"": 168}",,2026-12-22T09:23:09.941255+00:00
+V1,Basic,Q08,Information not found in the provided documents.,0.987,"{""prompt_token_count"": 128, ""candidates_token_count"": 8, ""total_token_count"": 136}",,2026-12-22T09:23:10.928926+00:00
+V1,Basic,Q09,Information not found in the provided documents.,5.883,"{""prompt_token_count"": 118, ""candidates_token_count"": 8, ""total_token_count"": 126}",,2026-12-22T09:23:16.811739+00:00
+V1,Basic,Q10,Information not found in the provided documents.,1.114,"{""prompt_token_count"": 139, ""candidates_token_count"": 8, ""total_token_count"": 147}",,2026-12-22T09:23:17.926507+00:00
+V2,Explicit,Q01,The minimum internship duration is twelve (12) weeks [GLI_001].,1.408,"{""prompt_token_count"": 203, ""candidates_token_count"": 19, ""total_token_count"": 222}",,2026-12-22T09:23:19.335301+00:00
+V2,Explicit,Q02,"The purpose of industrial training is to enhance students' knowledge and skills in their respective professional fields, as well as to serve as an effort to produce competent, creative, and authoritative graduates [GLI_002].",0.769,"{""prompt_token_count"": 213, ""candidates_token_count"": 44, ""total_token_count"": 257}",,2026-12-22T09:23:20.104997+00:00
+V2,Explicit,Q03,"Based on the provided document, three objectives of industrial training are:
+
+1. To provide work experience in an industry related to the student's field [GLI_003].
+2. To apply academic knowledge and skills in actual work [GLI_003].
+3. To train effective communication [GLI_003]. *(Note: Other valid objectives from the text include preparing technical reports and fostering teamwork [GLI_003].)*",1.163,"{""prompt_token_count"": 210, ""candidates_token_count"": 98, ""total_token_count"": 308}",,2026-12-22T09:23:21.269178+00:00
+V2,Explicit,Q04,"To register for industrial training, students must meet the following conditions as determined by the faculty: achieve the specified Credit Dapat (earned credits) level, and/or take all prerequisite courses specified by the faculty, and/or fulfill additional conditions set by the faculty [GLI_007].",1.729,"{""prompt_token_count"": 222, ""candidates_token_count"": 59, ""total_token_count"": 281}",,2026-12-22T09:23:22.998606+00:00
+V2,Explicit,Q05,Mahasiswa tidak dibenarkan mendaftar lain-lain kursus ketika menjalani LI (Students are not allowed to register for other courses while undertaking industrial training) [GLI_007].,0.636,"{""prompt_token_count"": 186, ""candidates_token_count"": 40, ""total_token_count"": 226}",,2026-12-22T09:23:23.635268+00:00
+V2,Explicit,Q06,Students are not allowed to change their industrial training placement except with the permission of the Faculty [GLI_008].,7.496,"{""prompt_token_count"": 187, ""candidates_token_count"": 25, ""total_token_count"": 212}",,2026-12-22T09:23:31.131650+00:00
+V2,Explicit,Q07,"Students who wish to undertake industrial training overseas must obtain permission from the university, and all costs involved are the students' responsibility [GLI_008].",6.556,"{""prompt_token_count"": 199, ""candidates_token_count"": 32, ""total_token_count"": 231}",,2026-12-22T09:23:37.687956+00:00
+V2,Explicit,Q08,Information not found in the provided documents.,1.136,"{""prompt_token_count"": 192, ""candidates_token_count"": 8, ""total_token_count"": 200}",,2026-12-22T09:46:34.280779+00:00
+V2,Explicit,Q09,Information not found in the provided documents.,0.908,"{""prompt_token_count"": 182, ""candidates_token_count"": 8, ""total_token_count"": 190}",,2026-12-22T09:46:41.190861+00:00
+V2,Explicit,Q10,Information not found in the provided documents. Please contact the relevant university office for further assistance.,0.413,"{""prompt_token_count"": 203, ""candidates_token_count"": 18, ""total_token_count"": 221}",,2026-12-22T09:23:38.244082+00:00
+V3,Decomposed,Q01,"Step 1 - Scope: The question concerns university internship information.
+Step 2 - Evidence: The supplied context directly supports the requested information.
+Step 3 - Answer: The minimum internship duration for industrial training (LI) is twelve (12) weeks [GLI_001].
+Step 4 - Safety: Used only the provided context and source ID without inventing facts.
+Step 5 - Abstention: Not applicable as the information is present.",8.264,"{""prompt_token_count"": 220, ""candidates_token_count"": 96, ""total_token_count"": 316}",,2026-12-22T09:46:55.457258+00:00
+V3,Decomposed,Q02,"**Step 1 - Scope:** Yes, the question concerns university internship information (industrial training / Latihan Industri).
+
+**Step 2 - Evidence:** The supplied context directly states the purpose of industrial training (LI).
+
+**Step 3 - Answer:** The purpose of industrial training is to enhance students' knowledge and skills in their respective professional fields, as well as an effort to produce skilled, creative, and competent graduates (Source ID: GLI_002).
+
+**Step 4 & 5:** Rules applied accordingly.",6.955,"{""prompt_token_count"": 230, ""candidates_token_count"": 109, ""total_token_count"": 339}",,2026-12-22T09:23:45.263660+00:00
+V3,Decomposed,Q03,"Step 1 - Scope: The question concerns university internship information (industrial training objectives).
+
+Step 2 - Evidence: The supplied context directly supports the requested information.
+
+Step 3 - Answer: Three objectives of industrial training are:
+1. To provide work experience in an industry related to the student's field (memberi pengalaman bekerja di industri berkaitan bidang mahasiswa).
+2. To apply academic knowledge and skills in actual work (mengaplikasikan pengetahuan dan kemahiran akademik dalam pekerjaan sebenar).
+3. To train effective communication (melatih komunikasi berkesan).
+*(Source ID: GLI_003)*
+
+Step 4 - Safety: Followed rules strictly.
+
+Step 5 - Abstention: Not applicable as information is supported.",1.113,"{""prompt_token_count"": 227, ""candidates_token_count"": 156, ""total_token_count"": 383}",,2026-12-22T09:47:02.573471+00:00
+V3,Decomposed,Q04,"**Step 1 - Scope:** The question concerns university internship information (industrial training / Latihan Industri).
+
+**Step 2 - Evidence:** The supplied context directly supports the requested information regarding the conditions for registering for industrial training (LI).
+
+**Step 3 - Answer:** Students are permitted to register for industrial training (LI) after meeting the following conditions: achieving the ""Kredit Dapat"" (Earned Credits) level determined by the faculty, and/or taking all prerequisite courses determined by the faculty, and/or additional conditions set by the faculty (Source ID: GLI_007).
+
+**Step 4 & 5:** Applied (no guessing or outside knowledge used).",1.571,"{""prompt_token_count"": 239, ""candidates_token_count"": 141, ""total_token_count"": 380}",,2026-12-22T09:47:10.146585+00:00
+V3,Decomposed,Q05,"Step 1 - Scope: The question concerns university internship information (LI / Latihan Industri).
+Step 2 - Evidence: The supplied context directly supports the requested information (""Mahasiswa tidak dibenarkan mendaftar lain-lain kursus ketika menjalani LI."").
+Step 3 - Answer: No, students are not allowed to register for other courses while undertaking industrial training (Source ID: GLI_007).
+Step 4 - Safety: Followed strictly.
+Step 5 - Abstention: Not applicable as information is available.",0.878,"{""prompt_token_count"": 203, ""candidates_token_count"": 112, ""total_token_count"": 315}",,2026-12-22T09:47:17.028326+00:00
+V3,Decomposed,Q06,"**Step 1 - Scope:** Yes, the question concerns university internship (industrial training / LI) information.
+
+**Step 2 - Evidence:** The provided context states: ""Mahasiswa tidak dibenarkan bertukar tempat LI kecuali dengan kebenaran pihak Fakulti."" This directly supports the answer regarding changing placement.
+
+**Step 3 - Answer:** No, students are not allowed to change their industrial training placement except with the permission of the Faculty [GLI_008].
+
+**Step 4 - Safety:** Followed. No outside knowledge or invented facts were used.
+
+**Step 5 - Abstention:** Not applicable as the information is supported.",1.125,"{""prompt_token_count"": 204, ""candidates_token_count"": 136, ""total_token_count"": 340}",,2026-12-22T09:47:24.156329+00:00
+V3,Decomposed,Q07,"**Step 1 - Scope:** The question concerns university internship information (industrial training / *latihan industri* / LI).
+
+**Step 2 - Evidence:** The provided context states that students wishing to undertake LI overseas must obtain permission from the university, and all costs involved are borne by the student.
+
+**Step 3 - Answer:** Students undertaking industrial training overseas must obtain permission from the university, and all associated costs are the responsibility of the student (Source ID: GLI_008).
+
+**Step 4 - Safety:** Followed. No outside knowledge or assumptions were used.
+
+**Step 5 - Abstention:** Not applicable as the information is supported.",1.146,"{""prompt_token_count"": 216, ""candidates_token_count"": 138, ""total_token_count"": 354}",,2026-12-22T09:47:31.305644+00:00
+V3,Decomposed,Q08,"Step 1 - Scope: The question concerns university internship information (internship allowance).
+Step 2 - Evidence: Check the supplied context. The context mentions the duration of the internship (at least 12 weeks), but it does not contain any information about the monthly internship allowance amount.
+Step 3 & 4 - Answer/Safety: The information is missing from the provided documents.
+Step 5 - Abstention: Information not found in the provided documents. Please contact the relevant university office for further information regarding internship allowances.",0.956,"{""prompt_token_count"": 209, ""candidates_token_count"": 109, ""total_token_count"": 318}",,2026-12-22T09:47:38.264550+00:00
+V3,Decomposed,Q09,"Step 1 - Scope: The question concerns university internship information.
+Step 2 - Evidence: The supplied context does not mention the exact minimum CGPA required for internship registration; it only mentions reaching the required earned credits (Kredit Dapat) determined by the faculty.
+Step 3 - Answer: Not applicable.
+Step 4 - Safety: No guessing or outside knowledge used.
+Step 5 - Abstention: Information not found in the provided documents. Please direct your inquiries to the relevant faculty or university office for the exact GPA requirements.",1.494,"{""prompt_token_count"": 199, ""candidates_token_count"": 111, ""total_token_count"": 310}",,2026-12-22T09:47:45.761602+00:00
+V3,Decomposed,Q10,"Step 1 - Scope: The question concerns university internship information.
+Step 2 - Evidence: The supplied context does not contain any information regarding a calendar deadline for submitting an internship placement application.
+Step 3 - Answer: N/A
+Step 4 - Safety: Do not guess, invent facts, use outside knowledge, or make official decisions.
+Step 5 - Abstention: Information not found in the provided documents. Please contact your respective faculty office for further assistance regarding internship deadlines.",0.954,"{""prompt_token_count"": 220, ""candidates_token_count"": 101, ""total_token_count"": 321}",,2026-12-22T09:47:52.717582+00:00

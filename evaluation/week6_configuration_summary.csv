@@ -1,0 +1,4 @@
+﻿Configuration,Answer Accuracy,Citation Presence,Correct Abstention,Average Latency (s),Minimum Latency (s),Maximum Latency (s),Observation
+V1 Basic,7/7 (100%),7/7 (100%),3/3 (100%),1.949,0.444,5.976,"Best preliminary balance; simplest prompt and fastest average response."
+V2 Explicit,6/7 (85.71%),7/7 (100%),3/3 (100%),2.221,0.413,7.496,"One semantic error in Q02: used authoritative instead of capable."
+V3 Decomposed,7/7 (100%),7/7 (100%),3/3 (100%),2.446,0.878,8.264,"Correct in the inspected cases, but more verbose and slower."
