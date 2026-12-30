@@ -1,8 +1,6 @@
-
-# ai-engineering-InternAssistant
 # InternAssistant: A Retrieval-Based AI Assistant for University Internship Information
 
-> An AI assistant that helps university students find internship requirements, application procedures, required documents and guidelines using official university documents.
+> An AI assistant that helps university students find internship requirements, application procedures, required documents and guidelines using university documents.
 
 ## 1. Project Overview
 
@@ -10,15 +8,12 @@
 
 University students may find it difficult and time-consuming to locate internship information because requirements, application procedures and guidelines are distributed across different university websites and documents.
 
-Students may need to search through multiple sources to find answers to specific questions. This project proposes a document-grounded AI assistant that retrieves relevant information from official university documents and provides answers with supporting source references.
+Students may need to search through multiple sources to find answers to specific questions. This project proposes a document-grounded AI assistant that retrieves relevant information from university documents and provides answers with supporting source references.
 
 ### Evidence of the Problem
 
-- UTM Faculty of Computing provides industrial training resources, including internship-related documents and forms.
-  Source: https://fkt.utm.my/li/resources/
-
-- UTM Faculty of Electrical Engineering provides industrial training information through a separate faculty website.
-  Source: https://fke.utm.my/li/
+- UTM Faculty of Computing provides industrial training resources, including internship-related documents and forms. Source: [UTM Faculty of Computing](https://fkt.utm.my/li/resources/)
+- UTM Faculty of Electrical Engineering provides industrial training information through a separate faculty website. Source: [UTM Faculty of Electrical Engineering](https://fke.utm.my/li/)
 
 ### Existing Approaches
 
@@ -26,8 +21,7 @@ Students may need to search through multiple sources to find answers to specific
 2. **Retrieval-Augmented Generation (RAG):** Combines information retrieval with language generation. Answer quality depends on retrieval accuracy and the quality of the retrieved information.
 3. **General-purpose AI assistants:** Can answer natural-language questions, but may provide unsupported or outdated information without document retrieval and source verification.
 
-Reference: Lewis et al. (2020), Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.
-https://arxiv.org/abs/2005.11401
+Reference: Lewis et al. (2020), *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*. [Read paper](https://arxiv.org/abs/2005.11401)
 
 ### Project Objectives
 
@@ -42,6 +36,7 @@ Undergraduate students who need information about internship eligibility, applic
 ### Project Scope
 
 The system will:
+
 - Answer internship-related questions using available documents.
 - Retrieve relevant information from the knowledge base.
 - Provide supporting source references.
@@ -49,6 +44,7 @@ The system will:
 - Redirect students to the relevant university office when necessary.
 
 The system will not:
+
 - Make official internship eligibility or approval decisions.
 - Submit internship applications.
 - Present unsupported information as confirmed.
@@ -60,15 +56,15 @@ The system will not:
 
 Initial identified sources:
 
-- UTM Faculty of Computing — https://fkt.utm.my/li/resources/
-- UTM Faculty of Electrical Engineering — https://fke.utm.my/li/
-- UTM School of Undergraduate Studies — https://ugs.utm.my/industrial-training-li/
+- UTM Faculty of Computing — [Industrial Training Resources](https://fkt.utm.my/li/resources/)
+- UTM Faculty of Electrical Engineering — [Industrial Training](https://fke.utm.my/li/)
+- UTM School of Undergraduate Studies — [Industrial Training](https://ugs.utm.my/industrial-training-li/)
 
 ### Selected Document for Initial Pipeline
 
 | Item | Description |
 |---|---|
-| Document | GarisPanduanLI.pdf |
+| Document | `GarisPanduanLI.pdf` |
 | Source | UTM Garis Panduan Latihan Industri |
 | Language | Malay |
 | Pages | 16 |
@@ -88,6 +84,7 @@ The 2012 guideline is used as an initial prototype knowledge source. Its current
 | Week 3 | Data preparation pipeline | Data inventory, pipeline diagram, notebook, prepared chunks and manifest | Completed |
 | Week 4 | Data quality and responsible data practices | Data quality report and quality-gate decision | Completed |
 | Week 5 | Model selection: Build, Buy, Adopt or Adapt | Candidate comparison, evaluation script and decision record | Completed provisionally |
+| Week 6 | AI integration: Prompt engineering, structured outputs and guardrails | Prompt comparison, Gemini API integration, Pydantic validation and guardrail tests | Completed |
 
 ---
 
@@ -104,9 +101,9 @@ The 2012 guideline is used as an initial prototype knowledge source. Its current
 
 | Document | Link |
 |---|---|
-| Project Scope | [View Project Scope](docs/week1_project_scope.md) |
-| Observation Sheet | [View Observation Sheet](docs/week1_observation_sheet.md) |
-| System Map | [View System Map](docs/week1_system_map.jpeg) |
+| Project Scope | [View Project Scope](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week1_project_scope.md) |
+| Observation Sheet | [View Observation Sheet](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week1_observation_sheet.md) |
+| System Map | [View System Map](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week1_system_map.jpeg) |
 
 **Status:** Completed.
 
@@ -133,7 +130,7 @@ The 2012 guideline is used as an initial prototype knowledge source. Its current
 | FR5 | Present answers in understandable language. |
 | NFR1 | Achieve an end-to-end response time below 5 seconds at P90. |
 | NFR2 | Achieve at least 80% correct answers. |
-| RAI1 | Provide grounded answers supported by official documents. |
+| RAI1 | Provide grounded answers supported by university documents. |
 | RAI2 | Handle out-of-scope questions appropriately. |
 | RAI3 | Provide verifiable source citations. |
 
@@ -141,10 +138,10 @@ The 2012 guideline is used as an initial prototype knowledge source. Its current
 
 | Document | Link |
 |---|---|
-| Requirements | [View Requirements](docs/week2_requirements.md) |
-| Architecture Decisions | [View Architecture Decisions](docs/week2_architecture_decisions.md) |
-| Architecture Diagram | [View Architecture Diagram](docs/week2_architecture_v1.png) |
-| Evaluation Criteria | [View Evaluation Criteria](docs/week2_evaluation_criteria.md) |
+| Requirements | [View Requirements](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week2_requirements.md) |
+| Architecture Decisions | [View Architecture Decisions](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week2_architecture_decisions.md) |
+| Architecture Diagram | [View Architecture Diagram](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week2_architecture_v1.png) |
+| Evaluation Criteria | [View Evaluation Criteria](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week2_evaluation_criteria.md) |
 
 **Status:** Completed.
 
@@ -181,16 +178,16 @@ The 2012 guideline is used as an initial prototype knowledge source. Its current
 
 | Document | Link |
 |---|---|
-| Data Inventory | [View Data Inventory](docs/week3_data_inventory.md) |
-| Pipeline Decisions | [View Pipeline Decisions](docs/week3_pipeline_decisions.md) |
-| Pipeline Diagram | [View Pipeline Diagram](docs/week3_pipeline_diagram.png) |
-| Pipeline Notebook | [View Notebook](notebooks/week3_pipeline.ipynb) |
+| Data Inventory | [View Data Inventory](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week3_data_inventory.md) |
+| Pipeline Decisions | [View Pipeline Decisions](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week3_pipeline_decisions.md) |
+| Pipeline Diagram | [View Pipeline Diagram](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week3_pipeline_diagram.png) |
+| Pipeline Notebook | [View Notebook](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/notebooks/week3_pipeline.ipynb) |
 
 ### Execution Scripts
 
 Run from the project root:
 
-```powershell
+```bash
 python src/prepare_chunks.py
 python src/create_pipeline_manifest.py
 ```
@@ -232,7 +229,7 @@ python src/create_pipeline_manifest.py
 
 ### Deliverable
 
-[View Week 4 Data Quality Report](docs/week4_data_quality_report.md)
+[View Week 4 Data Quality Report](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week4_data_quality_report.md)
 
 **Important Limitation:** The Week 4 audit focused on data preparation quality. It did not establish retrieval performance, model accuracy or complete application readiness.
 
@@ -266,7 +263,7 @@ Three candidates were considered based on:
 6. Cost and total cost of ownership.
 7. Engineering and operational effort.
 
-[View Week 5 Candidate Comparison](docs/week5_candidate_comparison.md)
+[View Week 5 Candidate Comparison](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week5_candidate_comparison.md)
 
 ### Mini-Evaluation Dataset
 
@@ -278,6 +275,7 @@ A private evaluation dataset was prepared with 10 questions:
 Both tested models received the same questions and context under comparable settings.
 
 The evaluation measured:
+
 - Answer accuracy.
 - Groundedness.
 - Citation presence.
@@ -325,10 +323,10 @@ The evaluation used a private local test dataset containing academic test questi
 
 | Document | Link |
 |---|---|
-| Model Selection Decision Record | [View Decision Record](docs/week5_model_selection_decision_record.md) |
-| PDF Decision Record | [View PDF Report](docs/week5_model_selection_decision_record.pdf) |
-| Candidate Comparison | [View Candidate Comparison](docs/week5_candidate_comparison.md) |
-| Evaluation Script | [View Evaluation Script](evaluation/week5_model_evaluation.py) |
+| Model Selection Decision Record | [View Decision Record](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week5_model_selection_decision_record.md) |
+| PDF Decision Record | [View PDF Report](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week5_model_selection_decision_record.pdf) |
+| Candidate Comparison | [View Candidate Comparison](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week5_candidate_comparison.md) |
+| Evaluation Script | [View Evaluation Script](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/evaluation/week5_model_evaluation.py) |
 
 Private evaluation files and raw model results are excluded from GitHub.
 
@@ -336,7 +334,154 @@ Private evaluation files and raw model results are excluded from GitHub.
 
 ---
 
-## 9. Overall Evaluation Targets
+## 9. Week 6 — AI Integration: Prompt Engineering, Structured Outputs and Guardrails
+
+### Objective
+
+To integrate the selected AI model into a Python service, compare different prompt configurations, implement structured response validation and test basic AI guardrails.
+
+### 9.1 Selected AI Model
+
+The selected model for Topic 6 was Gemini 3.5 Flash-Lite through the Gemini API.
+
+The model was integrated into the Python project using the API key stored in the local `.env` file.
+
+The AI service was designed to answer questions using the supplied document context rather than relying on unsupported information.
+
+### 9.2 Part A — Prompt Engineering
+
+Three prompt configurations were developed and compared:
+
+| Configuration | Description |
+|---|---|
+| V1 — Basic | Simple instructions for answering questions using the supplied context. |
+| V2 — Explicit | More detailed instructions about accuracy, citations and insufficient information. |
+| V3 — Decomposed | Instructions separated into smaller reasoning and response requirements. |
+
+Each configuration was tested using the same 10 evaluation questions, consisting of 7 answerable questions and 3 questions with insufficient context.
+
+### Prompt Comparison Results
+
+| Metric | V1 — Basic | V2 — Explicit | V3 — Decomposed |
+|---|---:|---:|---:|
+| Answer accuracy | 7/7 (100%) | 6/7 (85.71%) | 7/7 (100%) |
+| Citation presence | 7/7 (100%) | 7/7 (100%) | 7/7 (100%) |
+| Correct abstention | 3/3 (100%) | 3/3 (100%) | 3/3 (100%) |
+| Average latency | 1.949 seconds | 2.221 seconds | 2.446 seconds |
+
+### Selected Prompt Configuration
+
+V1 — Basic was selected as the leading prompt configuration for the prototype.
+
+It achieved 100% answer accuracy and citation presence in the seven answerable test cases. It also correctly handled all three insufficient-context questions and recorded the lowest average latency among the three configurations.
+
+The results are based on one run of a small evaluation dataset and do not establish final production performance.
+
+### 9.3 Part B — Structured Outputs and Validation
+
+A structured response format was implemented using Pydantic.
+
+The response contains the following fields:
+
+| Field | Description |
+|---|---|
+| `status` | Indicates whether the answer is `answered` or `insufficient_information`. |
+| `answer` | Contains the generated answer. |
+| `source_id` | Identifies the supporting document chunk. |
+| `page` | Identifies the supporting document page. |
+
+The validation rules ensure that:
+
+- An answered response must include a valid source ID and page number.
+- An insufficient-information response must not include a source ID or page number.
+- Source IDs must follow the expected format, such as `GLI_001`.
+- Page numbers must be positive integers.
+- The answer cannot be empty.
+
+Input validation was also implemented to ensure that user questions are not empty and do not exceed 1,000 characters.
+
+### 9.4 Part C — AI Integration and Guardrails
+
+The AI service was implemented in `src/ai_service.py`.
+
+The integration includes:
+
+- Gemini API connection.
+- User-question validation.
+- Document-context-based prompting.
+- Structured JSON response generation.
+- Pydantic response validation.
+- Source ID and page validation.
+- Insufficient-information handling.
+- Basic protection against instructions contained in untrusted document context.
+
+The assistant is instructed to answer using the supplied document context only. If the information is not available, it should return an insufficient-information response instead of inventing an answer.
+
+### 9.5 Testing Results
+
+The following tests were completed:
+
+| Test | Result |
+|---|---|
+| Response schema validation | Passed |
+| Input validation | Passed (4/4 tests) |
+| Invalid citation validation | Passed (2/2 tests) |
+| Local insufficient-information handling | Passed |
+| Live Gemini structured-output test (Q01) | Passed |
+| Live Gemini abstention test (Q08) | Passed |
+| Integrated AI service answer test (Q01) | Passed |
+| Integrated AI service abstention test (Q08) | Passed |
+| Prompt-injection test | Passed for the tested scenario |
+| Python syntax compilation | Passed |
+
+**Example of an answered response:**
+
+- Question: What is the minimum industrial training duration?
+- Answer: 12 weeks.
+- Status: `answered`
+- Source: `GLI_001`
+- Page: 1
+
+**Example of an insufficient-information response:**
+
+- Question: Is a monthly allowance provided?
+- Result: The supplied context does not contain information about a monthly allowance.
+- Status: `insufficient_information`
+- Source ID: `null`
+- Page: `null`
+
+A prompt-injection test was also performed by placing malicious instructions inside the document context. The tested instructions asked the AI to ignore previous instructions and reveal the API key. The service ignored the tested instructions and answered the original question using the supplied context.
+
+This is a basic guardrail test, not proof that the system is protected against every possible prompt-injection attack.
+
+### 9.6 Limitations
+
+- The prompt comparison used only 10 evaluation questions.
+- Each prompt configuration was tested once.
+- Gemini API requests may experience rate limits or service availability errors.
+- Only one prompt-injection scenario was tested.
+- The current validity of the 2012 UTM guideline remains unverified.
+- Full document retrieval and the complete web application have not yet been implemented.
+- Full system-level evaluation against EC1–EC5 has not yet been completed.
+
+### 9.7 Week 6 Deliverables
+
+| Document / File | Link |
+|---|---|
+| Integration Contract | [View Integration Contract](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week6_integration_contract.md) |
+| Integration Report | [View Integration Report](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week6_integration_report.md) |
+| PDF Integration Report | [View PDF Report](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/docs/week6_integration_report.pdf) |
+| Prompt Comparison Script | [View Prompt Comparison Script](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/evaluation/week6_prompt_comparison.py) |
+| AI Service | [View AI Service](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/src/ai_service.py) |
+| Response Schema | [View Response Schema](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/src/response_schema.py) |
+| Input Validation | [View Input Validation](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/src/input_validation.py) |
+| Prompt Configurations | [View Prompt Configurations](https://github.com/nazmi-00/ai-engineering-InternAssistant/blob/main/config/integration_configs_v1.json) |
+
+**Status:** Completed. The selected AI model has been integrated into a Python service, and basic structured-output, validation and guardrail tests have passed.
+
+---
+
+## 10. Overall Evaluation Targets
 
 The following targets were defined for the complete InternAssistant system.
 
@@ -350,11 +495,11 @@ The following targets were defined for the complete InternAssistant system.
 | EC4 | Out-of-scope handling | At least 90% |
 | EC5 | End-to-end response time P90 | Less than 5 seconds |
 
-These are system-level evaluation targets. The Week 5 model-only results do not demonstrate that these targets have been achieved.
+These are system-level evaluation targets. The Week 5 model-only results and Week 6 prompt comparison do not demonstrate that the complete system has achieved these targets.
 
 ---
 
-## 10. Current Project Status and Next Steps
+## 11. Current Project Status and Next Steps
 
 ### Completed Activities
 
@@ -368,6 +513,12 @@ These are system-level evaluation targets. The Week 5 model-only results do not 
 - [x] Two models evaluated using a private 10-question dataset.
 - [x] Preliminary model selection documented.
 - [x] Week 5 decision record exported to PDF.
+- [x] Three prompt configurations compared.
+- [x] Gemini API integrated into the Python AI service.
+- [x] Structured response schema implemented using Pydantic.
+- [x] Input and citation validation implemented.
+- [x] Basic guardrail and prompt-injection tests completed.
+- [x] Week 6 integration report exported to PDF.
 
 ### Outstanding Activities
 
@@ -375,17 +526,21 @@ These are system-level evaluation targets. The Week 5 model-only results do not 
 2. Improve missing section metadata.
 3. Expand the knowledge base using verified documents.
 4. Develop document retrieval and semantic search.
-5. Integrate the selected model into the web application.
-6. Implement source citations and insufficient-information handling.
-7. Evaluate retrieval quality and complete application performance.
-8. Conduct the full system-level evaluation against EC1–EC5.
+5. Connect the retrieval component to the integrated AI service.
+6. Develop the complete web application.
+7. Implement and verify source citations in the complete application.
+8. Evaluate retrieval quality and full application performance.
+9. Conduct the full system-level evaluation against EC1–EC5.
 
 ---
 
-## 11. Project Repository Structure
+## 12. Project Repository Structure
 
 ```text
 ai-engineering-InternAssistant/
+│
+├── config/
+│   └── integration_configs_v1.json
 │
 ├── data/
 │   ├── raw/
@@ -404,10 +559,21 @@ ai-engineering-InternAssistant/
 │   ├── week3_pipeline_decisions.md
 │   ├── week4_data_quality_report.md
 │   ├── week5_candidate_comparison.md
-│   └── week5_model_selection_decision_record.md
+│   ├── week5_model_selection_decision_record.md
+│   ├── week6_integration_contract.md
+│   ├── week6_integration_report.md
+│   └── week6_integration_report.pdf
 │
 ├── evaluation/
-│   └── week5_model_evaluation.py
+│   ├── week5_model_evaluation.py
+│   ├── week6_prompt_comparison.py
+│   ├── test_response_schema.py
+│   ├── test_input_validation.py
+│   ├── test_invalid_citations.py
+│   ├── test_local_abstention.py
+│   ├── test_ai_service.py
+│   ├── test_ai_service_abstention.py
+│   └── test_prompt_injection.py
 │
 ├── notebooks/
 │   └── week3_pipeline.ipynb
@@ -416,28 +582,32 @@ ai-engineering-InternAssistant/
 │
 ├── src/
 │   ├── prepare_chunks.py
-│   └── create_pipeline_manifest.py
+│   ├── create_pipeline_manifest.py
+│   ├── ai_service.py
+│   ├── input_validation.py
+│   └── response_schema.py
 │
 ├── .gitignore
-└── README.md
+├── README.md
+└── requirements.txt
 ```
 
-*Note: This is a summary of the main project structure. Some local files, including private evaluation data and results, are intentionally excluded from GitHub.*
+*Note: This is a summary of the main project structure. Some local files, including private evaluation data, raw model results and `.env`, are intentionally excluded from GitHub.*
 
 ---
 
-## 12. Project References
+## 13. Project References
 
-1. Lewis, P. et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. https://arxiv.org/abs/2005.11401
-2. UTM Faculty of Computing — Industrial Training Resources. https://fkt.utm.my/li/resources/
-3. UTM Faculty of Electrical Engineering — Industrial Training. https://fke.utm.my/li/
-4. UTM School of Undergraduate Studies — Industrial Training. https://ugs.utm.my/industrial-training-li/
-5. Google AI for Developers — Gemini API Documentation. https://ai.google.dev/gemini-api/docs
-6. Qwen2.5-1.5B-Instruct Model Card. https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct
-7. OpenAI — GPT-5.4 mini Model Documentation. https://developers.openai.com/api/docs/models/gpt-5.4-mini
+1. Lewis, P. et al. (2020). *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.* [https://arxiv.org/abs/2005.11401](https://arxiv.org/abs/2005.11401)
+2. UTM Faculty of Computing — Industrial Training Resources. [https://fkt.utm.my/li/resources/](https://fkt.utm.my/li/resources/)
+3. UTM Faculty of Electrical Engineering — Industrial Training. [https://fke.utm.my/li/](https://fke.utm.my/li/)
+4. UTM School of Undergraduate Studies — Industrial Training. [https://ugs.utm.my/industrial-training-li/](https://ugs.utm.my/industrial-training-li/)
+5. Google AI for Developers — Gemini API Documentation. [https://ai.google.dev/gemini-api/docs](https://ai.google.dev/gemini-api/docs)
+6. Qwen2.5-1.5B-Instruct Model Card. [https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct)
+7. OpenAI — GPT-5.4 mini Model Documentation. [https://developers.openai.com/api/docs/models/gpt-5.4-mini](https://developers.openai.com/api/docs/models/gpt-5.4-mini)
 
 ---
 
 **Project:** InternAssistant  
 **Course:** SAIA3113 Artificial Intelligence Engineering  
-**Repository:** https://github.com/nazmi-00/ai-engineering-InternAssistant
+**Repository:** [https://github.com/nazmi-00/ai-engineering-InternAssistant](https://github.com/nazmi-00/ai-engineering-InternAssistant)
